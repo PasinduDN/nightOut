@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/packages/api_client/melos_api_client.iml" filepath="$PROJECT_DIR$/packages/api_client/melos_api_client.iml" />
+      <module fileurl="file://$PROJECT_DIR$/packages/authentication/melos_authentication.iml" filepath="$PROJECT_DIR$/packages/authentication/melos_authentication.iml" />
+      <module fileurl="file://$PROJECT_DIR$/packages/backend_server/melos_backend_server.iml" filepath="$PROJECT_DIR$/packages/backend_server/melos_backend_server.iml" />
+      <module fileurl="file://$PROJECT_DIR$/packages/core/melos_core.iml" filepath="$PROJECT_DIR$/packages/core/melos_core.iml" />
+      <module fileurl="file://$PROJECT_DIR$/flutter_app/melos_flutter_app.iml" filepath="$PROJECT_DIR$/flutter_app/melos_flutter_app.iml" />
+      <module fileurl="file://$PROJECT_DIR$/melos_party_app_monorepo.iml" filepath="$PROJECT_DIR$/melos_party_app_monorepo.iml" />
+    </modules>
+  </component>
+</project>

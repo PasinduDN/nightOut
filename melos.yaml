@@ -1,0 +1,21 @@
+name: party_app_monorepo
+
+packages:
+  - flutter_app
+  - packages/** # The '/**' finds all packages inside the packages folder
+
+scripts:
+  # This command installs all dependencies for all packages
+  bootstrap:
+    run: melos exec -- "flutter pub get"
+    description: Bootstrap the monorepo, installing all dependencies.
+
+  # A script to run code generation everywhere (for json_serializable)
+  build:
+    run: melos exec -- "flutter pub run build_runner build --delete-conflicting-outputs"
+    description: Run build_runner in all packages.
+  
+  # A convenience script to start your backend server
+  start_backend:
+    run: cd packages/backend_server && dart_frog dev
+    description: Run the backend server in development mode.

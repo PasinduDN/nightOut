@@ -1,0 +1,9 @@
+name: nightout_workspace
+description: A workspace for the NightOut application.
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dev_dependencies:
+  # This is the crucial line that fixes the error
+  melos: ^5.0.0
